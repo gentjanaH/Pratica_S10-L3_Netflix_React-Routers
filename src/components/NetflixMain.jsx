@@ -1,5 +1,3 @@
-
-
 import { Container, Row, Col, Carousel } from 'react-bootstrap';
 import NetflixCarousel from "./NetflixCarousel";
 

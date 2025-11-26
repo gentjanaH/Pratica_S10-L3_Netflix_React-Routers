@@ -62,7 +62,8 @@ const NetflixCarousel = function ({ query, onMovieSelect }) {
                             style={{ cursor: "pointer" }}
                             onClick={() => {
                                 onMovieSelect(movie)
-                                navigate(`./MovieDetails/${movie.imdbID}`)
+                                // navigate(`./MovieDetails/${movie.imdbID}`)
+                                navigate("/MovieDetails")
                             }}
                         />
                     </Col>

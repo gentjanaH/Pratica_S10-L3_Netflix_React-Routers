@@ -23,7 +23,7 @@ const App = function () {
 
           <Route path="/" element={<NetflixMain onMovieSelect={setSelectedMovie} />} />
           <Route path="/TvShows" element={<TvShows onMovieSelect={setSelectedMovie} />} />
-          <Route path="/MovieDetails/:id" element={<MovieDetails movie={selectedMovie} />} />
+          <Route path="/MovieDetails" element={<MovieDetails movie={selectedMovie} />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         <NetflixFooter />
